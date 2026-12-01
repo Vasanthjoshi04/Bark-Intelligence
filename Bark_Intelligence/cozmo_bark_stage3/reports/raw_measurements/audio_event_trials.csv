@@ -1,0 +1,1 @@
+trial_id,timestamp_utc,dog_id,session_id,clip_path,ground_truth,model_prediction,score,threshold,environment,distance_m,notes
