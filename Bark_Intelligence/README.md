@@ -1,4 +1,4 @@
-# Cozmo AI — Bark Intelligence Collar (combined project)
+# Cozmo AI — Bark Intelligence Collar
 
 **Project package version: 0.3.2**
 
